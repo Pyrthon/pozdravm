@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Видео-поздравление</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 32px 16px; color: #fff5f4;
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: radial-gradient(ellipse at 15% 15%, #693c67 0%, transparent 48%),
+        radial-gradient(ellipse at 90% 85%, #483977 0%, transparent 48%), #20172e;
+    }
+    main { width: min(100%, 900px); text-align: center; }
+    .badge {
+      display: inline-block; padding: 7px 16px; border: 1px solid #ffffff40;
+      border-radius: 100px; color: #ffcfbd; font-size: 13px; letter-spacing: .12em;
+      text-transform: uppercase; background: #ffffff0d;
+    }
+    h1 { font-size: clamp(34px, 6vw, 66px); line-height: 1.1; margin: 20px 0 12px; letter-spacing: -.04em; }
+    p { margin: 0 0 28px; color: #e2d0e2; font-size: clamp(16px, 2.5vw, 20px); line-height: 1.5; }
+    .frame {
+      padding: 8px; border-radius: 22px; border: 1px solid #ffffff40;
+      background: #ffffff16; box-shadow: 0 20px 65px #10091d70;
+    }
+    video { display: block; width: 100%; max-height: 70vh; border-radius: 15px; background: #100d16; }
+    footer { margin-top: 22px; font-size: 14px; color: #c9b4cb; }
+    @media (max-width: 480px) { .frame { padding: 5px; border-radius: 14px; } video { border-radius: 10px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Тёплые пожелания</span>
+    <h1>С праздником!</h1>
+    <p>Для тебя — особенное видео-поздравление.</p>
+    <div class="frame">
+      <video controls playsinline preload="metadata" aria-label="Видео-поздравление">
+        <source src="greeting.mp4" type="video/mp4">
+        Ваш браузер не поддерживает воспроизведение видео. <a href="greeting.mp4">Открыть видео</a>
+      </video>
+    </div>
+    <footer>С наилучшими пожеланиями</footer>
+  </main>
+</body>
+</html>
